@@ -1,6 +1,10 @@
 # E-Shop Demo
 
-A Flask-based E-Shop demonstration.
+![shop.the-whiz.dev preview](docs/preview.webp)
+
+Demo e-commerce storefront built with Python, Flask, and Bootstrap 5. Products use Stripe Buy Buttons in test mode, so no real payments are taken.
+
+**Live demo:** [shop.the-whiz.dev](https://shop.the-whiz.dev)
 
 ## Setup
 
